@@ -558,5 +558,96 @@
   "consola": "snes",
   "tamanho": 4194304,
   "sha256": "cb2fdfce61858063bf4c9da4228381c3ec3abe423f4d378cddd174ae4adb261e"
+ },
+ {
+  "nome": "0339 - Sonic Advance (E)(Lightforce).gba",
+  "asset": "0339.-.Sonic.Advance.E.Lightforce.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "a57c8c1a3e19a65baadc4a2fb4aa669e5ef462153ae9536634adbe6e03154b08"
+ },
+ {
+  "nome": "Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It).gba",
+  "asset": "Sonic.Advance.2.USA.En.Ja.Fr.De.Es.It.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "f2b7a3329401a02706d87560f61da3e6da2ca42f2b9ae98a86d78e0529cb7260"
+ },
+ {
+  "nome": "Sonic Battle (USA) (En,Ja,Fr,De,Es,It).gba",
+  "asset": "Sonic.Battle.USA.En.Ja.Fr.De.Es.It.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "536c7d7bdb37862c79d048c351b0c61ffe8380c71e1be8b15d537549272b72a9"
+ },
+ {
+  "nome": "Dragon Ball Z - Supersonic Warriors (USA).gba",
+  "asset": "Dragon.Ball.Z.-.Supersonic.Warriors.USA.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "588fd0bb53541a0c0ac49cc4192226988ab307dc3bee3c8328ee1a952d52091c"
+ },
+ {
+  "nome": "Sonic The Hedgehog - Genesis (USA).gba",
+  "asset": "Sonic.The.Hedgehog.-.Genesis.USA.gba",
+  "consola": "gba",
+  "tamanho": 4194304,
+  "sha256": "37e88fa67799e6fbfa6369fcf9786f73e8df20cd806a7f03474da4970cbae71b"
+ },
+ {
+  "nome": "Sonic Advance 3 (USA) (En,Ja,Fr,De,Es,It).gba",
+  "asset": "Sonic.Advance.3.USA.En.Ja.Fr.De.Es.It.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "f937fa93b97b14b9fb9fce98844c534f936222d21d1fdb5f1af42292bad32c85"
+ },
+ {
+  "nome": "Dragon Ball Z - Supersonic Warriors 2 (USA).nds",
+  "asset": "Dragon.Ball.Z.-.Supersonic.Warriors.2.USA.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "9b587138182981b60d0a3db02f6d82c713420ae2368b03af461c97c77a8c8fb9"
+ },
+ {
+  "nome": "Sonic Rush (USA) (En,Ja,Fr,De,Es,It).nds",
+  "asset": "Sonic.Rush.USA.En.Ja.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "9fb3c797f08fd69d7f52f1266d2f0ab6c37727a3b4e808910d5d5a9599b26986"
+ },
+ {
+  "nome": "Sonic Rush Adventure (USA) (En,Ja,Fr,De,Es,It).nds",
+  "asset": "Sonic.Rush.Adventure.USA.En.Ja.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "0c6cca0e21c6f1ac0b52ad9929a597af3184798cbf13b7e4565cdf8db4a583e5"
+ },
+ {
+  "nome": "Sonic & SEGA All-Stars Racing (USA) (En,Fr,Es).nds",
+  "asset": "Sonic.SEGA.All-Stars.Racing.USA.En.Fr.Es.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "6c94df6b9c2670626a9a6a859db1463841fe7330769daab942bae020d5045dd3"
+ },
+ {
+  "nome": "Mario & Sonic at the Olympic Games (USA) (En,Fr,De,Es,It).nds",
+  "asset": "Mario.Sonic.at.the.Olympic.Games.USA.En.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "faf49bcbcb8c38abe3d9f6ea7127b95574602eff81b0680b84cbf90d82679646"
+ },
+ {
+  "nome": "4274 - Mario & Sonic at the Olympic Winter Games (US)(M3)(XenoPhobia).nds",
+  "asset": "4274.-.Mario.Sonic.at.the.Olympic.Winter.Games.US.M3.XenoPhobia.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "7dc534680a18d6b6ff27d5e8f9718152127f3941f9d14491c88afad60daf2420"
+ },
+ {
+  "nome": "Sonic Chronicles - The Dark Brotherhood (USA) (En,Fr,De,Es,It).nds",
+  "asset": "Sonic.Chronicles.-.The.Dark.Brotherhood.USA.En.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "b252868bd6d2ac8d0c4e99c9493f006ea7e1096d12b67d6d34c99053d0410c5b"
  }
 ]
