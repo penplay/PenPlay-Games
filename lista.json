@@ -1,0 +1,562 @@
+[
+ {
+  "nome": "3538 - Grand Theft Auto - Chinatown Wars (EU)(M5)(XenoPhobia).nds",
+  "asset": "3538.-.Grand.Theft.Auto.-.Chinatown.Wars.EU.M5.XenoPhobia.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "3c944ef4408e321aa0887855054d8b53c86a2e250c2e69cd46f38a162c45fad4"
+ },
+ {
+  "nome": "LEGO Marvel Super Heroes - Universe in Peril (USA) (En,Fr,Es,Pt).nds",
+  "asset": "LEGO.Marvel.Super.Heroes.-.Universe.in.Peril.USA.En.Fr.Es.Pt.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "9bb2134f7a14ec8c726d91e89447c5f4a9c7298bb2177db38d4cbe3fa50205d9"
+ },
+ {
+  "nome": "Resident Evil - Deadly Silence (USA).nds",
+  "asset": "Resident.Evil.-.Deadly.Silence.USA.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "e72a5f9180592dde1973150e0fa785be07d4d5cda911999d9e1a90de52c772f3"
+ },
+ {
+  "nome": "Sims 3, The (USA) (En,Fr,Es) (NDSi Enhanced).nds",
+  "asset": "Sims.3.The.USA.En.Fr.Es.NDSi.Enhanced.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "d42e03e66bc2cf447b74038ed0c766573cd70db23eeba69ec22c3df29a93ec8a"
+ },
+ {
+  "nome": "Tomb Raider - Underworld (USA) (En,Fr,Es).nds",
+  "asset": "Tomb.Raider.-.Underworld.USA.En.Fr.Es.nds",
+  "consola": "nds",
+  "tamanho": 134217728,
+  "sha256": "53b15acdf3f12ccff9e9cd85d4b0ae2e13286e5ebbd08eaa8e2c59a5b05a8581"
+ },
+ {
+  "nome": "Resident Evil 2 - Dual Shock Ver. (USA) (Disc 1) (Track 1).bin",
+  "asset": "Resident.Evil.2.-.Dual.Shock.Ver.USA.Disc.1.Track.1.bin",
+  "consola": "ps1",
+  "tamanho": 668960544,
+  "sha256": "3eee42c8f920ed3d4cb5ab1a4271e3ae8c32efcbe511115bc7752eb3d00aaf87"
+ },
+ {
+  "nome": "Pokemon - Blue Version (USA, Europe) (SGB Enhanced).gb",
+  "asset": "Pokemon.-.Blue.Version.USA.Europe.SGB.Enhanced.gb",
+  "consola": "gb",
+  "tamanho": 1048576,
+  "sha256": "2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d"
+ },
+ {
+  "nome": "Pokemon - Yellow Version - Special Pikachu Edition (USA, Europe) (GBC,SGB Enhanced).gb",
+  "asset": "Pokemon.-.Yellow.Version.-.Special.Pikachu.Edition.USA.Europe.GBC.SGB.Enhanced.gb",
+  "consola": "gb",
+  "tamanho": 1048576,
+  "sha256": "8cbaa499397e4f1a679c992ea9382a2dd7942ab398b48c19829c2d9529de47bf"
+ },
+ {
+  "nome": "Super Mario Land (World) (Rev 1).gb",
+  "asset": "Super.Mario.Land.World.Rev.1.gb",
+  "consola": "gb",
+  "tamanho": 65536,
+  "sha256": "49fbd2f61f953d5ef28cab73e357e524c3009ad19fcf30f6a9ee0ae273be41dc"
+ },
+ {
+  "nome": "Super Mario Land 2 - 6 Golden Coins (USA, Europe) (Rev 2).gb",
+  "asset": "Super.Mario.Land.2.-.6.Golden.Coins.USA.Europe.Rev.2.gb",
+  "consola": "gb",
+  "tamanho": 524288,
+  "sha256": "42045a1642f77b568534ab85b9db93c8a33d2b95c38ae84c987f497e8d52f97f"
+ },
+ {
+  "nome": "Tetris (JUE) (V1.1) [!].gb",
+  "asset": "Tetris.JUE.V1.1.gb",
+  "consola": "gb",
+  "tamanho": 32768,
+  "sha256": "0d6535aef23969c7e5af2b077acaddb4a445b3d0df7bf34c8acef07b51b015c3"
+ },
+ {
+  "nome": "2207 - Pokemon - Versione Smeraldo (I)(Pokemon Rapers).gba",
+  "asset": "2207.-.Pokemon.-.Versione.Smeraldo.I.Pokemon.Rapers.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "1c8fc0a8a50dce7ccb4a8f30294551b49b011216f3572d8cbd66f388d10b2375"
+ },
+ {
+  "nome": "Batman - Vengeance (USA) (En,Fr,Es).gba",
+  "asset": "Batman.-.Vengeance.USA.En.Fr.Es.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "760a9f3d9c6f8117b274c5435edfa7c5c7caeeb3ce6d8b197035ec442686b074"
+ },
+ {
+  "nome": "Batman Begins (USA, Europe) (En,Fr,De,Es,It,Nl).gba",
+  "asset": "Batman.Begins.USA.Europe.En.Fr.De.Es.It.Nl.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "1cf4376fb235252b43b4365527914e356a9af9c6299eee90ab6b138bae05f6bd"
+ },
+ {
+  "nome": "Castlevania - Aria of Sorrow (USA).gba",
+  "asset": "Castlevania.-.Aria.of.Sorrow.USA.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "910f88d3701e6c9f99c0d63660c14c61d8b79b0c17bfd7b35a15185be36430a5"
+ },
+ {
+  "nome": "Classic NES Series - Super Mario Bros. (USA, Europe).gba",
+  "asset": "Classic.NES.Series.-.Super.Mario.Bros.USA.Europe.gba",
+  "consola": "gba",
+  "tamanho": 4194304,
+  "sha256": "23e247be81422f29dfc0e48c152d670292c304a8f9f35fe05e4dcb1b02a1a6c3"
+ },
+ {
+  "nome": "Crash Bandicoot - The Huge Adventure (USA).gba",
+  "asset": "Crash.Bandicoot.-.The.Huge.Adventure.USA.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "6be639d1db218ca2bf2b1ff0ee0867334404cead5fb6684af4870d4644a15635"
+ },
+ {
+  "nome": "Donkey Kong Country (USA).gba",
+  "asset": "Donkey.Kong.Country.USA.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "3d624dba4b99aca263e70ddb041e448c9d41ea43b52ffed320198e1e12d8980e"
+ },
+ {
+  "nome": "Dragon Ball - Advanced Adventure (USA).gba",
+  "asset": "Dragon.Ball.-.Advanced.Adventure.USA.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "89a13559f76cf708d679c2d4f1d90d97333205e27dae72b47a7200715c57702e"
+ },
+ {
+  "nome": "Kirby & The Amazing Mirror (USA).gba",
+  "asset": "Kirby.The.Amazing.Mirror.USA.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "cfb194cd0cb373787094a962852e3e564fb2ecdb0609fe065afdd8de3f4e11f1"
+ },
+ {
+  "nome": "Kirby - Nightmare in Dream Land (USA).gba",
+  "asset": "Kirby.-.Nightmare.in.Dream.Land.USA.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "caa4e11b6102257939297710dc4b49f6cec307de67838b2e7b7627e81b155db8"
+ },
+ {
+  "nome": "LEGO Star Wars - The Video Game (USA, Europe) (En,Fr,De,Es,It,Nl,Da).gba",
+  "asset": "LEGO.Star.Wars.-.The.Video.Game.USA.Europe.En.Fr.De.Es.It.Nl.Da.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "15f383f118a142fae39477874ba2dcfea4d6e0971bc18d697572d64a22daa743"
+ },
+ {
+  "nome": "Need for Speed - Most Wanted (USA, Europe) (En,Fr,De,It).gba",
+  "asset": "Need.for.Speed.-.Most.Wanted.USA.Europe.En.Fr.De.It.gba",
+  "consola": "gba",
+  "tamanho": 8388608,
+  "sha256": "333c92924aa9db3e5938f596fdf22a6e391aadae5d75e4cf73416d6ecf39d728"
+ },
+ {
+  "nome": "Pokemon - Emerald Version (USA, Europe).gba",
+  "asset": "Pokemon.-.Emerald.Version.USA.Europe.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af"
+ },
+ {
+  "nome": "Pokemon - FireRed Version (USA, Europe) (Rev 1).gba",
+  "asset": "Pokemon.-.FireRed.Version.USA.Europe.Rev.1.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "729041b940afe031302d630fdbe57c0c145f3f7b6d9b8eca5e98678d0ca4d059"
+ },
+ {
+  "nome": "Pokemon - Leaf Green Version (U) (V1.1).gba",
+  "asset": "Pokemon.-.Leaf.Green.Version.U.V1.1.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "2f978f635b9593f6ca26ec42481c53a6b39f6cddd894ad5c062c1419fac58825"
+ },
+ {
+  "nome": "Pokemon - Sapphire Version (USA, Europe) (Rev 2).gba",
+  "asset": "Pokemon.-.Sapphire.Version.USA.Europe.Rev.2.gba",
+  "consola": "gba",
+  "tamanho": 16777216,
+  "sha256": "02ca41513580a8b780989dee428df747b52a0b1a55bec617886b4059eb1152fb"
+ },
+ {
+  "nome": "Super Mario Advance 2 - Super Mario World (USA, Australia).gba",
+  "asset": "Super.Mario.Advance.2.-.Super.Mario.World.USA.Australia.gba",
+  "consola": "gba",
+  "tamanho": 4194304,
+  "sha256": "63d9fff04c635990a5c205a99ea64bfa698aa5cb9ec1333360063bbee949a4f3"
+ },
+ {
+  "nome": "Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).gba",
+  "asset": "Super.Mario.Advance.4.-.Super.Mario.Bros.3.USA.Australia.Rev.1.gba",
+  "consola": "gba",
+  "tamanho": 4194304,
+  "sha256": "53ec98fc672d94e3962ba854805ce5005e07e10a4c7ed4e7dbec7a2ca7846562"
+ },
+ {
+  "nome": "Casper (USA).gbc",
+  "asset": "Casper.USA.gbc",
+  "consola": "gbc",
+  "tamanho": 1048576,
+  "sha256": "1ff537c010391d6b865b5113d03a9c6601e43659f341f5db2bfc5cc501b6aa04"
+ },
+ {
+  "nome": "Dragon Ball Z - Legendary Super Warriors (USA).gbc",
+  "asset": "Dragon.Ball.Z.-.Legendary.Super.Warriors.USA.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "8dab48cc81d14bcee7c73274df09cf5c4dd44c3b93d10a5a3175e04fead25dee"
+ },
+ {
+  "nome": "Grand Theft Auto (USA) (GB Compatible).gbc",
+  "asset": "Grand.Theft.Auto.USA.GB.Compatible.gbc",
+  "consola": "gbc",
+  "tamanho": 4194304,
+  "sha256": "77e9ab506b0995d958fa4b320b9076ee3408de063f76140663c01ae6c32ae3aa"
+ },
+ {
+  "nome": "Grand Theft Auto 2 (USA).gbc",
+  "asset": "Grand.Theft.Auto.2.USA.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "52e8248389c93f3efd82b19029a2eb91318d498d6c683f1e8b2d537cdd509a08"
+ },
+ {
+  "nome": "Mario Golf (USA).gbc",
+  "asset": "Mario.Golf.USA.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "3b6938db5bb58350957cd0dd79daa8c15ab3560913e548588bd6382d2f556b9a"
+ },
+ {
+  "nome": "Mario Tennis GB (J) [C][!].gbc",
+  "asset": "Mario.Tennis.GB.J.C.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "bc9d363cd702693a3af5c3e089e6881fbdbe2d9162995fe601243d2029fd26d7"
+ },
+ {
+  "nome": "Pokemon - Crystal Version (USA, Europe) (Rev 1).gbc",
+  "asset": "Pokemon.-.Crystal.Version.USA.Europe.Rev.1.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2"
+ },
+ {
+  "nome": "Pokemon - Gold Version (USA, Europe) (SGB Enhanced) (GB Compatible).gbc",
+  "asset": "Pokemon.-.Gold.Version.USA.Europe.SGB.Enhanced.GB.Compatible.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "fb0016d27b1e5374e1ec9fcad60e6628d8646103b5313ca683417f52b97e7e4e"
+ },
+ {
+  "nome": "Pokemon - Silver Version (USA, Europe) (SGB Enhanced) (GB Compatible).gbc",
+  "asset": "Pokemon.-.Silver.Version.USA.Europe.SGB.Enhanced.GB.Compatible.gbc",
+  "consola": "gbc",
+  "tamanho": 2097152,
+  "sha256": "72b190859a59623cbef6c49d601f8de52c1d2331b4f08a8d2acc17274fc19a8c"
+ },
+ {
+  "nome": "Pokemon Prism 2012 (Beta) (Gold Hack).gbc",
+  "asset": "Pokemon.Prism.2012.Beta.Gold.Hack.gbc",
+  "consola": "gbc",
+  "tamanho": 4194304,
+  "sha256": "86a69faccaac3229f5d1520da9ec685d6da76308f055be0feed088a57c366105"
+ },
+ {
+  "nome": "Tom Clancy's Rainbow Six (USA, Europe) (En,Fr,De).gbc",
+  "asset": "Tom.Clancy.s.Rainbow.Six.USA.Europe.En.Fr.De.gbc",
+  "consola": "gbc",
+  "tamanho": 1048576,
+  "sha256": "aceaf844999ea06e30bb7ee60f722e2e022d2e4f521ba26a9f60dfa9eb15de98"
+ },
+ {
+  "nome": "Yu-Gi-Oh! - Dark Duel Stories (USA).gbc",
+  "asset": "Yu-Gi-Oh.-.Dark.Duel.Stories.USA.gbc",
+  "consola": "gbc",
+  "tamanho": 4194304,
+  "sha256": "4336ce47861a57c2127aebb3d81cf02e4eb418bf01f3a342afca9f8dd3a1c618"
+ },
+ {
+  "nome": "Aladdin (USA).md",
+  "asset": "Aladdin.USA.md",
+  "consola": "md",
+  "tamanho": 2097152,
+  "sha256": "a3779fc77994780e80d05bb557f800110d0398d34b951baa8c0a14910014ded3"
+ },
+ {
+  "nome": "Mortal Kombat (World).md",
+  "asset": "Mortal.Kombat.World.md",
+  "consola": "md",
+  "tamanho": 2097152,
+  "sha256": "658547d3115c52f165a269099a9f7eaf66e5303a5004abf4a8774bcce6565bd2"
+ },
+ {
+  "nome": "Batman of the Future - Return of the Joker (E) (M3) [!].z64",
+  "asset": "Batman.of.the.Future.-.Return.of.the.Joker.E.M3.z64",
+  "consola": "n64",
+  "tamanho": 8388608,
+  "sha256": "6a636c8b91752d8bb6c5e4e591c11ea7908a1459fbb51f0416fa812815429c09"
+ },
+ {
+  "nome": "Donkey Kong 64 (USA).z64",
+  "asset": "Donkey.Kong.64.USA.z64",
+  "consola": "n64",
+  "tamanho": 33554432,
+  "sha256": "b6347d9f1f75d38a88d829b4f80b1acf0d93344170a5fbe9546c484dae416ce3"
+ },
+ {
+  "nome": "Doom 64 (USA) (Rev 1).z64",
+  "asset": "Doom.64.USA.Rev.1.z64",
+  "consola": "n64",
+  "tamanho": 8388608,
+  "sha256": "c28eaac9a8a8cc1d30c1b50fbb04622c2ddeb9b14ddcecc6edbaad4a6d067f3f"
+ },
+ {
+  "nome": "GoldenEye 007 (USA).z64",
+  "asset": "GoldenEye.007.USA.z64",
+  "consola": "n64",
+  "tamanho": 12582912,
+  "sha256": "2cdcec8a9f0cb6e36337f3ee39d8ad105dc8afa6ba1c02d466e8f5b771f9a162"
+ },
+ {
+  "nome": "LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).z64",
+  "asset": "LEGO.Racers.USA.En.Fr.De.Es.It.Nl.Sv.No.Da.Fi.z64",
+  "consola": "n64",
+  "tamanho": 16777216,
+  "sha256": "dbbfdfde4abf4b0bec60470fe8ed412f2b0a360b9237066b952ef8d53f74c0ce"
+ },
+ {
+  "nome": "Legend of Zelda, The - Ocarina of Time (U) (V1.2) [!].z64",
+  "asset": "Legend.of.Zelda.The.-.Ocarina.of.Time.U.V1.2.z64",
+  "consola": "n64",
+  "tamanho": 33554432,
+  "sha256": "49acd3885f13b0730119b78fb970911cc8aba614fe383368015c21565983368d"
+ },
+ {
+  "nome": "Mario Kart 64 (USA).z64",
+  "asset": "Mario.Kart.64.USA.z64",
+  "consola": "n64",
+  "tamanho": 12582912,
+  "sha256": "d6b8538dd63f0132ecb2856e7d32816ed3c30e3e479aecd23cf83fb6ba17a5da"
+ },
+ {
+  "nome": "Pokemon Stadium 2 (USA).z64",
+  "asset": "Pokemon.Stadium.2.USA.z64",
+  "consola": "n64",
+  "tamanho": 67108864,
+  "sha256": "8160abe7d4b9734317000c44e9f882efefe4cc6359eacded98be62f2811e40a9"
+ },
+ {
+  "nome": "Super Mario 64 (USA).z64",
+  "asset": "Super.Mario.64.USA.z64",
+  "consola": "n64",
+  "tamanho": 8388608,
+  "sha256": "17ce077343c6133f8c9f2d6d6d9a4ab62c8cd2aa57c40aea1f490b4c8bb21d91"
+ },
+ {
+  "nome": "Super Smash Bros. (USA).z64",
+  "asset": "Super.Smash.Bros.USA.z64",
+  "consola": "n64",
+  "tamanho": 16777216,
+  "sha256": "15592e79d3c5295cef4371d4992f0bd25bec2102fc29644c93e682f7ea99ef3d"
+ },
+ {
+  "nome": "Tony Hawk's Pro Skater 3 (USA).z64",
+  "asset": "Tony.Hawk.s.Pro.Skater.3.USA.z64",
+  "consola": "n64",
+  "tamanho": 16777216,
+  "sha256": "93c8a1be89390ef27e5f2da709ca16c9a24936538766c6774640cf534c9d2aee"
+ },
+ {
+  "nome": "1479 - Animal Crossing - Wild World (v01) (U)(Independent).nds",
+  "asset": "1479.-.Animal.Crossing.-.Wild.World.v01.U.Independent.nds",
+  "consola": "nds",
+  "tamanho": 33554432,
+  "sha256": "b2b7031f1d08dd0544952757a1ab2164501b16fae2a44b64954a03a76e31fb87"
+ },
+ {
+  "nome": "Assassin's Creed - Altair's Chronicles (USA) (En,Fr,Es).nds",
+  "asset": "Assassin.s.Creed.-.Altair.s.Chronicles.USA.En.Fr.Es.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "88265258b5ffd86dd74d5574eace0a7fb99e9ae1d5360a397afd48d62e5ac71d"
+ },
+ {
+  "nome": "Cars (USA).nds",
+  "asset": "Cars.USA.nds",
+  "consola": "nds",
+  "tamanho": 16777216,
+  "sha256": "212fa83ba1b2d84b318f96c2490c66a699cec731f7861fe6e523046e5ae266c8"
+ },
+ {
+  "nome": "Castlevania - Dawn of Sorrow (USA).nds",
+  "asset": "Castlevania.-.Dawn.of.Sorrow.USA.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "3ddc8b0eac841b6005ff4c38a184b517fa8225ac905aad951b0572850358d8b0"
+ },
+ {
+  "nome": "Club Penguin - Elite Penguin Force (USA) (En,Fr,Es) (Rev 2).nds",
+  "asset": "Club.Penguin.-.Elite.Penguin.Force.USA.En.Fr.Es.Rev.2.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "89fed99652527bbe6bc9c6cafa3a292f875f95ea8bfce705caf91febb55a815b"
+ },
+ {
+  "nome": "Dragon Ball - Origins (USA).nds",
+  "asset": "Dragon.Ball.-.Origins.USA.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "a299cb15b33b188b57d1012ea13aa81409930e763c0fa49cb1e93f83ca37dbe3"
+ },
+ {
+  "nome": "Mario Kart DS (USA) (En,Fr,De,Es,It).nds",
+  "asset": "Mario.Kart.DS.USA.En.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 33554432,
+  "sha256": "0ea8a91a0ae3e9db26337c25a6a8568f6737fa36c1e0761988c0fa0ecbf210ed"
+ },
+ {
+  "nome": "Namco Museum DS (USA).nds",
+  "asset": "Namco.Museum.DS.USA.nds",
+  "consola": "nds",
+  "tamanho": 16777216,
+  "sha256": "3a37de4484e47cbf8d96294c4412fe00ee31671976848ec3921fa9aede0e7195"
+ },
+ {
+  "nome": "New Super Mario Bros. (USA).nds",
+  "asset": "New.Super.Mario.Bros.USA.nds",
+  "consola": "nds",
+  "tamanho": 33554432,
+  "sha256": "9f67fef1b4c73e966767f6153431ada3751dc1b0da2c70f386c14a5e3017f354"
+ },
+ {
+  "nome": "Phoenix Wright - Ace Attorney - Justice for All (USA).nds",
+  "asset": "Phoenix.Wright.-.Ace.Attorney.-.Justice.for.All.USA.nds",
+  "consola": "nds",
+  "tamanho": 33554432,
+  "sha256": "ecc16381aa55c6cd129b8e4e2e9b2726c4afde26d7e881bd8bd1d6d6bf47de0c"
+ },
+ {
+  "nome": "Plants vs. Zombies (USA).nds",
+  "asset": "Plants.vs.Zombies.USA.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "43dfad7bcaea611a770034919d3fbf77c0ffe41b81483a0eec7774d7c5c418ad"
+ },
+ {
+  "nome": "Rayman DS (USA) (En,Fr,Es).nds",
+  "asset": "Rayman.DS.USA.En.Fr.Es.nds",
+  "consola": "nds",
+  "tamanho": 33554432,
+  "sha256": "131a3fc8e348fb5e1e446daf531ddcfd8f7593cee303d925a2ec24f4e0f5223a"
+ },
+ {
+  "nome": "Sims 2, The (USA) (En,Fr,De,Es,It).nds",
+  "asset": "Sims.2.The.USA.En.Fr.De.Es.It.nds",
+  "consola": "nds",
+  "tamanho": 67108864,
+  "sha256": "f1576966af86d99f302a721577b5c166c33f62d17a16356b0a3bf4736b2d035a"
+ },
+ {
+  "nome": "Legend of Zelda, The (USA) (Rev 1).nes",
+  "asset": "Legend.of.Zelda.The.USA.Rev.1.nes",
+  "consola": "nes",
+  "tamanho": 131088,
+  "sha256": "89232edf4f9b52e3cb872094bc78973de080befca2ddea893b6e936066514d4e"
+ },
+ {
+  "nome": "Metal Slug X (USA).bin",
+  "asset": "Metal.Slug.X.USA.bin",
+  "consola": "ps1",
+  "tamanho": 104315904,
+  "sha256": "45cde149878fe945d0219fd0f61ca09856aee66bdcc9119de21c0583f1d0667d"
+ },
+ {
+  "nome": "Adventures of Batman & Robin, The (USA).sfc",
+  "asset": "Adventures.of.Batman.Robin.The.USA.sfc",
+  "consola": "snes",
+  "tamanho": 2097152,
+  "sha256": "8083307f3f4b7df9e5bf53d5f25877c2e548f0f677540d4ee62d60ccca3098f8"
+ },
+ {
+  "nome": "Batman - Revenge of the Joker (U).smc",
+  "asset": "Batman.-.Revenge.of.the.Joker.U.smc",
+  "consola": "snes",
+  "tamanho": 1048576,
+  "sha256": "51cc42c58145f3e33b762e8ff36e9a9b7016ca831306d0d5f84830948a1a5967"
+ },
+ {
+  "nome": "Kirby Super Star (USA).sfc",
+  "asset": "Kirby.Super.Star.USA.sfc",
+  "consola": "snes",
+  "tamanho": 4194304,
+  "sha256": "4e095fbbdec4a16b075d7140385ff68b259870ca9e3357f076dfff7f3d1c4a62"
+ },
+ {
+  "nome": "Legend of Zelda, The - A Link to the Past (USA).sfc",
+  "asset": "Legend.of.Zelda.The.-.A.Link.to.the.Past.USA.sfc",
+  "consola": "snes",
+  "tamanho": 1048576,
+  "sha256": "66871d66be19ad2c34c927d6b14cd8eb6fc3181965b6e517cb361f7316009cfb"
+ },
+ {
+  "nome": "Mortal Kombat (USA) (Rev 1).sfc",
+  "asset": "Mortal.Kombat.USA.Rev.1.sfc",
+  "consola": "snes",
+  "tamanho": 2097152,
+  "sha256": "0953ca5ae01bbab6030a88ab071b44f0cd51ff8a37c6723e0aa639fee7a83634"
+ },
+ {
+  "nome": "Mortal Kombat 3 (USA).sfc",
+  "asset": "Mortal.Kombat.3.USA.sfc",
+  "consola": "snes",
+  "tamanho": 4194304,
+  "sha256": "417874aa57856fe93eefdb24066fa1a9ca3f23c72c09d5247ae2b3ab4b3d09d1"
+ },
+ {
+  "nome": "Mortal Kombat II (USA) (Rev 1).sfc",
+  "asset": "Mortal.Kombat.II.USA.Rev.1.sfc",
+  "consola": "snes",
+  "tamanho": 3145728,
+  "sha256": "ca2f86ca77f822fcd8e86f5a287f2a76d0becbb81a7bce73ae22909beb2f834c"
+ },
+ {
+  "nome": "SimCity 2000 - The Ultimate City Simulator (USA).sfc",
+  "asset": "SimCity.2000.-.The.Ultimate.City.Simulator.USA.sfc",
+  "consola": "snes",
+  "tamanho": 2097152,
+  "sha256": "bf74c58e4190faca2f3a967dc190fe529d13887d1262b72e057b5353e43cf67f"
+ },
+ {
+  "nome": "Street Fighter II Turbo (V1.0) (E) [!].smc",
+  "asset": "Street.Fighter.II.Turbo.V1.0.E.smc",
+  "consola": "snes",
+  "tamanho": 2621952,
+  "sha256": "98d0b789a8a0c25bf82c777cba7289faa14365133cb7ea9d822005a1fdca3101"
+ },
+ {
+  "nome": "Super Mario World (V1.1) (E) [!].smc",
+  "asset": "Super.Mario.World.V1.1.E.smc",
+  "consola": "snes",
+  "tamanho": 524800,
+  "sha256": "226494dbbf3e82e6ec24e8f81863fb40ad9cb7cf65ff8eb9545bc36d524e1714"
+ },
+ {
+  "nome": "Ultimate Mortal Kombat 3 (USA).sfc",
+  "asset": "Ultimate.Mortal.Kombat.3.USA.sfc",
+  "consola": "snes",
+  "tamanho": 4194304,
+  "sha256": "cb2fdfce61858063bf4c9da4228381c3ec3abe423f4d378cddd174ae4adb261e"
+ }
+]
