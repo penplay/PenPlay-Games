@@ -1,20 +1,20 @@
 # PenPlay Games
  
+## Here are a lot of games for your PenPlay
 
-## Aqui há vários jogos verificados para o teu PenPlay
+93 games, 3.1 GB in total.
 
-93 jogos, 3.1 GB no total
-Também podes baixar jogos em https://www.romsgames.net/ ou outro repositório de Roms.
+You can also download games from https://www.romsgames.net/ or another ROM repository.
 
-## Como meter um jogo no PenPlay
+## How to add a game to PenPlay
 
-1. Carrega em **Baixar** por baixo da capa para o baixar (tens de ter sessão iniciada no GitHub).
-2. Abre o PenPlay e junta o ficheiro pelo menu, ou copia-o para a pasta `roms/` da pen.
-3. O PenPlay converte-o na primeira vez que o abres (por conta disso, a primeira vez que abres o PenPlay com jogos novos, demmora mais).
+1. Click **Download** below the game cover to download it (you must be signed in to GitHub).
+2. Open PenPlay and add the file through the menu, or copy it to the `roms/` folder on your USB drive.
+3. PenPlay converts the game the first time you open it. Because of this, the first time you launch PenPlay with new games, it may take a little longer.
 
-### Consolas suportadas (`Nintendo Entertainment System`, `Super Nintendo Entertainment System`, `Nitendo 64`, `Game Boy`, `Game Boy Color`, `Game Boy Advanced`, `Nitendo DS`, `Mega Drive`, `PlayStation 1`).
- <br>
+### Supported consoles
 
+`Nintendo Entertainment System`, `Super Nintendo Entertainment System`, `Nintendo 64`, `Game Boy`, `Game Boy Color`, `Game Boy Advance`, `Nintendo DS`, `Mega Drive`, `PlayStation 1`.
 ## Nintendo Entertainment System
 
 <sub>release [<code>nes</code>](https://github.com/penplay/PenPlay-Games/releases/tag/nes) · 1 jogo · ⬇ 0</sub>
